@@ -4,6 +4,7 @@ from storage import analysis_path, save_analysis, load_analysis
 from winprob import add_losses
 from classify import add_labels
 from accuracy import game_accuracy, game_accuracy_harmonic_mean
+from evaluate import save_csv
 
 def game_review(username, link, DEPTH):
     game_id = parse_link(link)
@@ -19,6 +20,8 @@ def game_review(username, link, DEPTH):
 
     moves = add_losses(data["moves"], data["final_cp"])
     moves = add_labels(moves)
+    save_csv(game_id, "white", DEPTH, game_accuracy_harmonic_mean(moves)[0], 82.9)
+    save_csv(game_id, "black", DEPTH, game_accuracy_harmonic_mean(moves)[1], 97.4)
     # print(game_accuracy(moves))
     print(game_accuracy_harmonic_mean(moves))
 

@@ -23,4 +23,5 @@ def game_accuracy_harmonic_mean(moves):
             white.append(move_accuracy(move["loss"]))
         else:
             black.append(move_accuracy(move["loss"]))
-    return f"white_accuracy: {statistics.harmonic_mean(white)} \nblack_accuracy: {statistics.harmonic_mean(black)}"
+    # return f"white_accuracy: {statistics.harmonic_mean(white)} \nblack_accuracy: {statistics.harmonic_mean(black)}"
+    return (statistics.harmonic_mean(white), statistics.harmonic_mean(black))
