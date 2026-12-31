@@ -3,6 +3,7 @@ from engine import analyse_game
 from storage import analysis_path, save_analysis, load_analysis
 from winprob import add_losses
 from classify import add_labels
+from accuracy import game_accuracy
 
 def game_review(username, link, DEPTH):
     game_id = parse_link(link)
@@ -18,6 +19,7 @@ def game_review(username, link, DEPTH):
 
     moves = add_losses(data["moves"], data["final_cp"])
     moves = add_labels(moves)
+    print(game_accuracy(moves))
 
     return moves
 
