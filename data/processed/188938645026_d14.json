@@ -1,0 +1,326 @@
+{
+  "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.12.07\"]\n[Round \"-\"]\n[White \"jhon_1711\"]\n[Black \"Yamir51\"]\n[Result \"0-1\"]\n[CurrentPosition \"2r3k1/6p1/3pp1rp/1p6/4P3/2Pn1P2/P2Q3P/5q1K w - - 0 33\"]\n[Timezone \"UTC\"]\n[ECO \"B50\"]\n[ECOUrl \"https://www.chess.com/openings/Sicilian-Defense...3.Bc4-Nf6-4.d3-e6\"]\n[UTCDate \"2026.12.07\"]\n[UTCTime \"08:19:39\"]\n[WhiteElo \"1727\"]\n[BlackElo \"1505\"]\n[TimeControl \"60\"]\n[Termination \"Yamir51 won by checkmate\"]\n[StartTime \"08:19:39\"]\n[EndDate \"2026.12.07\"]\n[EndTime \"08:21:18\"]\n[Link \"https://www.chess.com/game/live/f23c0d50-f216-11f1-a361-a8d58a01000f\"]\n\n1. e4 {[%clk 0:00:59.8]} 1... c5 {[%clk 0:00:59.5]} 2. Nf3 {[%clk 0:00:59.3]} 2... d6 {[%clk 0:00:59.2]} 3. Bc4 {[%clk 0:00:59.2]} 3... Nf6 {[%clk 0:00:58.1]} 4. d3 {[%clk 0:00:58.2]} 4... e6 {[%clk 0:00:57.5]} 5. Bg5 {[%clk 0:00:57.8]} 5... Be7 {[%clk 0:00:57.1]} 6. Nbd2 {[%clk 0:00:57.4]} 6... a6 {[%clk 0:00:55.9]} 7. O-O {[%clk 0:00:56.8]} 7... b5 {[%clk 0:00:55.3]} 8. Bxe6 {[%clk 0:00:56.1]} 8... Bxe6 {[%clk 0:00:54.4]} 9. Re1 {[%clk 0:00:55.8]} 9... Nbd7 {[%clk 0:00:53.7]} 10. Nf1 {[%clk 0:00:55.7]} 10... h6 {[%clk 0:00:52]} 11. Bf4 {[%clk 0:00:54.8]} 11... Nh5 {[%clk 0:00:48.3]} 12. Be3 {[%clk 0:00:52.9]} 12... Nhf6 {[%clk 0:00:46.6]} 13. d4 {[%clk 0:00:52.3]} 13... cxd4 {[%clk 0:00:45.6]} 14. Nxd4 {[%clk 0:00:52.1]} 14... O-O {[%clk 0:00:44.6]} 15. f3 {[%clk 0:00:49.8]} 15... Rc8 {[%clk 0:00:43.3]} 16. Kh1 {[%clk 0:00:49.3]} 16... Nc5 {[%clk 0:00:42.6]} 17. c3 {[%clk 0:00:48.1]} 17... Nfd7 {[%clk 0:00:40.5]} 18. Nxe6 {[%clk 0:00:46.5]} 18... fxe6 {[%clk 0:00:39.6]} 19. Qc2 {[%clk 0:00:44.8]} 19... Ne5 {[%clk 0:00:38.7]} 20. Rad1 {[%clk 0:00:43.3]} 20... Nc4 {[%clk 0:00:37.7]} 21. Bc1 {[%clk 0:00:41.5]} 21... Bg5 {[%clk 0:00:36.3]} 22. b3 {[%clk 0:00:36.1]} 22... Bxc1 {[%clk 0:00:33.4]} 23. bxc4 {[%clk 0:00:34.4]} 23... Bf4 {[%clk 0:00:30.2]} 24. cxb5 {[%clk 0:00:32.9]} 24... axb5 {[%clk 0:00:30.1]} 25. Ne3 {[%clk 0:00:28.7]} 25... Qh4 {[%clk 0:00:29.3]} 26. g3 {[%clk 0:00:25.4]} 26... Bxg3 {[%clk 0:00:28.3]} 27. Qg2 {[%clk 0:00:24.9]} 27... Bxe1 {[%clk 0:00:27.3]} 28. Rxe1 {[%clk 0:00:24]} 28... Qxe1+ {[%clk 0:00:25.7]} 29. Nf1 {[%clk 0:00:23.5]} 29... Nd3 {[%clk 0:00:24.5]} 30. Kg1 {[%clk 0:00:21]} 30... Rf6 {[%clk 0:00:22.2]} 31. Kh1 {[%clk 0:00:18.6]} 31... Rg6 {[%clk 0:00:21.1]} 32. Qd2 {[%clk 0:00:16.2]} 32... Qxf1# {[%clk 0:00:20.1]} 0-1\n",
+  "moves": [
+    {
+      "move": "e2e4",
+      "best": "e2e4",
+      "cp": 29
+    },
+    {
+      "move": "c7c5",
+      "best": "e7e5",
+      "cp": 26
+    },
+    {
+      "move": "g1f3",
+      "best": "g1f3",
+      "cp": 34
+    },
+    {
+      "move": "d7d6",
+      "best": "b8c6",
+      "cp": 30
+    },
+    {
+      "move": "f1c4",
+      "best": "d2d4",
+      "cp": 32
+    },
+    {
+      "move": "g8f6",
+      "best": "g8f6",
+      "cp": 11
+    },
+    {
+      "move": "d2d3",
+      "best": "b1c3",
+      "cp": 7
+    },
+    {
+      "move": "e7e6",
+      "best": "b8c6",
+      "cp": 7
+    },
+    {
+      "move": "c1g5",
+      "best": "e1g1",
+      "cp": 10
+    },
+    {
+      "move": "f8e7",
+      "best": "h7h6",
+      "cp": -29
+    },
+    {
+      "move": "b1d2",
+      "best": "c4b5",
+      "cp": -23
+    },
+    {
+      "move": "a7a6",
+      "best": "b8c6",
+      "cp": -15
+    },
+    {
+      "move": "e1g1",
+      "best": "c4b3",
+      "cp": 2
+    },
+    {
+      "move": "b7b5",
+      "best": "h7h6",
+      "cp": -7
+    },
+    {
+      "move": "c4e6",
+      "best": "c4b3",
+      "cp": -2
+    },
+    {
+      "move": "c8e6",
+      "best": "c8e6",
+      "cp": -609
+    },
+    {
+      "move": "f1e1",
+      "best": "d3d4",
+      "cp": -585
+    },
+    {
+      "move": "b8d7",
+      "best": "h7h6",
+      "cp": -623
+    },
+    {
+      "move": "d2f1",
+      "best": "d3d4",
+      "cp": -558
+    },
+    {
+      "move": "h7h6",
+      "best": "h7h6",
+      "cp": -608
+    },
+    {
+      "move": "g5f4",
+      "best": "g5d2",
+      "cp": -595
+    },
+    {
+      "move": "f6h5",
+      "best": "e8g8",
+      "cp": -635
+    },
+    {
+      "move": "f4e3",
+      "best": "f4e3",
+      "cp": -558
+    },
+    {
+      "move": "h5f6",
+      "best": "h5f6",
+      "cp": -564
+    },
+    {
+      "move": "d3d4",
+      "best": "h2h3",
+      "cp": -573
+    },
+    {
+      "move": "c5d4",
+      "best": "f6e4",
+      "cp": -658
+    },
+    {
+      "move": "f3d4",
+      "best": "f3d4",
+      "cp": -533
+    },
+    {
+      "move": "e8g8",
+      "best": "d8c7",
+      "cp": -513
+    },
+    {
+      "move": "f2f3",
+      "best": "d4c6",
+      "cp": -468
+    },
+    {
+      "move": "a8c8",
+      "best": "d8c7",
+      "cp": -609
+    },
+    {
+      "move": "g1h1",
+      "best": "c2c3",
+      "cp": -592
+    },
+    {
+      "move": "d7c5",
+      "best": "d7c5",
+      "cp": -606
+    },
+    {
+      "move": "c2c3",
+      "best": "d1d2",
+      "cp": -590
+    },
+    {
+      "move": "f6d7",
+      "best": "f8e8",
+      "cp": -562
+    },
+    {
+      "move": "d4e6",
+      "best": "f1g3",
+      "cp": -477
+    },
+    {
+      "move": "f7e6",
+      "best": "f7e6",
+      "cp": -612
+    },
+    {
+      "move": "d1c2",
+      "best": "b2b4",
+      "cp": -585
+    },
+    {
+      "move": "d7e5",
+      "best": "d8e8",
+      "cp": -621
+    },
+    {
+      "move": "a1d1",
+      "best": "a1d1",
+      "cp": -624
+    },
+    {
+      "move": "e5c4",
+      "best": "e7g5",
+      "cp": -592
+    },
+    {
+      "move": "e3c1",
+      "best": "e4e5",
+      "cp": -540
+    },
+    {
+      "move": "e7g5",
+      "best": "e7h4",
+      "cp": -565
+    },
+    {
+      "move": "b2b3",
+      "best": "c1g5",
+      "cp": -575
+    },
+    {
+      "move": "g5c1",
+      "best": "c4e5",
+      "cp": -607
+    },
+    {
+      "move": "b3c4",
+      "best": "c2c1",
+      "cp": -578
+    },
+    {
+      "move": "c1f4",
+      "best": "c1g5",
+      "cp": -628
+    },
+    {
+      "move": "c4b5",
+      "best": "g2g3",
+      "cp": -625
+    },
+    {
+      "move": "a6b5",
+      "best": "a6b5",
+      "cp": -651
+    },
+    {
+      "move": "f1e3",
+      "best": "g2g3",
+      "cp": -630
+    },
+    {
+      "move": "d8h4",
+      "best": "d8e8",
+      "cp": -661
+    },
+    {
+      "move": "g2g3",
+      "best": "e3f1",
+      "cp": -669
+    },
+    {
+      "move": "f4g3",
+      "best": "f4g3",
+      "cp": -767
+    },
+    {
+      "move": "c2g2",
+      "best": "e1f1",
+      "cp": -744
+    },
+    {
+      "move": "g3e1",
+      "best": "g3e1",
+      "cp": -914
+    },
+    {
+      "move": "d1e1",
+      "best": "e4e5",
+      "cp": -945
+    },
+    {
+      "move": "h4e1",
+      "best": "h4e1",
+      "cp": -1132
+    },
+    {
+      "move": "e3f1",
+      "best": "g2g1",
+      "cp": -1227
+    },
+    {
+      "move": "c5d3",
+      "best": "c5e4",
+      "cp": -1919
+    },
+    {
+      "move": "h1g1",
+      "best": "h1g1",
+      "cp": -1195
+    },
+    {
+      "move": "f8f6",
+      "best": "e1c3",
+      "cp": -1251
+    },
+    {
+      "move": "g1h1",
+      "best": "a2a3",
+      "cp": -1275
+    },
+    {
+      "move": "f6g6",
+      "best": "d3f2",
+      "cp": -1699
+    },
+    {
+      "move": "g2d2",
+      "best": "f3f4",
+      "cp": -2038
+    },
+    {
+      "move": "e1f1",
+      "best": "e1f1",
+      "cp": -1999
+    }
+  ],
+  "final_cp": -2000
+}
