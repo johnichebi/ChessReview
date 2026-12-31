@@ -3,7 +3,7 @@ import statistics
 
 def move_accuracy(loss):
     score = 103.1668 * math.exp(-0.04354 * loss * 100) - 3.1669
-    return max(0, min(100, score))
+    return max(15, min(100, score))
 
 def game_accuracy(moves):
     white = []

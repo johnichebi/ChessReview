@@ -6,24 +6,27 @@ from classify import add_labels
 from accuracy import game_accuracy, game_accuracy_harmonic_mean
 from evaluate import save_csv
 
-def game_review(username, link, DEPTH):
-    game_id = parse_link(link)
+def game_review(game, DEPTH):
+    game_id = parse_link(game["url"])
     path = analysis_path(game_id, DEPTH)
 
     if path.exists():
         data = load_analysis(path)
     else:
-        pgn = get_game(username, game_id)
+        # pgn = get_game(username, game_id)
+        pgn = game["pgn"]
         moves, final_cp = analyse_game(pgn, DEPTH)
         data = {"pgn": pgn, "moves": moves, "final_cp": final_cp}
         save_analysis(data, path)
+    white_accuracy = game["accuracies"]["white"]
+    black_accuracy = game["accuracies"]["black"]
 
     moves = add_losses(data["moves"], data["final_cp"])
     moves = add_labels(moves)
-    save_csv(game_id, "white", DEPTH, game_accuracy_harmonic_mean(moves)[0], 82.9)
-    save_csv(game_id, "black", DEPTH, game_accuracy_harmonic_mean(moves)[1], 97.4)
+    save_csv(game_id, "white", DEPTH, game_accuracy(moves)[0], game_accuracy_harmonic_mean(moves)[0], white_accuracy)
+    save_csv(game_id, "black", DEPTH, game_accuracy(moves)[1], game_accuracy_harmonic_mean(moves)[1], black_accuracy)
     # print(game_accuracy(moves))
-    print(game_accuracy_harmonic_mean(moves))
+    # print(game_accuracy_harmonic_mean(moves))
 
     return moves
 

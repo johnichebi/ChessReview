@@ -1,11 +1,11 @@
 import math
 
-scores_list = []
 
 def cp_conversion(score):
     return 1/(1 + math.e ** (score * -0.00368))
 
 def add_losses(moves, cp_last):
+    scores_list = []
     for move in moves:
         score = cp_conversion(move["cp"])
         scores_list.append(score)

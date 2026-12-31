@@ -4,9 +4,9 @@ import csv
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 path = PROJECT_ROOT / "data" / "results.csv"
 
-def save_csv(game_id, color, depth, ma, ca):
-    header = ["game_id", "color", "depth", "my_accuracy", "cdc_accuracy"]
-    row = [game_id, color, depth, ma, ca]
+def save_csv(game_id, color, depth, pa, ha, ca):
+    header = ["game_id", "color", "depth", "plain_accuracy", "harmonic_accuracy", "cdc_accuracy"]
+    row = [game_id, color, depth, pa, ha, ca]
     file_exists = path.exists()
     if file_exists:
         with path.open("r", newline="", encoding="utf-8") as f:
