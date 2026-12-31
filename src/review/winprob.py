@@ -1,13 +1,11 @@
-from engine import centipawn_loss
 import math
 
-moves, cp_last = centipawn_loss()
 scores_list = []
 
 def cp_conversion(score):
     return 1/(1 + math.e ** (score * -0.00368))
 
-def add_losses():
+def add_losses(moves, cp_last):
     for move in moves:
         score = cp_conversion(move["cp"])
         scores_list.append(score)

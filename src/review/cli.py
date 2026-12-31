@@ -1,0 +1,27 @@
+from fetch import get_game, parse_link
+from engine import analyse_game
+from storage import analysis_path, save_analysis, load_analysis
+from winprob import add_losses
+from classify import add_labels
+
+def game_review(username, link, DEPTH):
+    game_id = parse_link(link)
+    path = analysis_path(game_id, DEPTH)
+
+    if path.exists():
+        data = load_analysis(path)
+    else:
+        pgn = get_game(username, game_id)
+        moves, final_cp = analyse_game(pgn, DEPTH)
+        data = {"pgn": pgn, "moves": moves, "final_cp": final_cp}
+        save_analysis(data, path)
+
+    moves = add_losses(data["moves"], data["final_cp"])
+    moves = add_labels(moves)
+
+    return moves
+
+if __name__ == "__main__":
+    link = "https://www.chess.com/game/live/190746404330?username=jhon_1711"
+    for move in game_review("jhon_1711", link, 14):
+        print(move["move"], move["label"])
