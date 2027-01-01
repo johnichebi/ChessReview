@@ -25,13 +25,12 @@ def game_review(game, DEPTH):
     moves = add_labels(moves)
     save_csv(game_id, "white", DEPTH, game_accuracy(moves)[0], game_accuracy_harmonic_mean(moves)[0], white_accuracy)
     save_csv(game_id, "black", DEPTH, game_accuracy(moves)[1], game_accuracy_harmonic_mean(moves)[1], black_accuracy)
-    # print(game_accuracy(moves))
-    # print(game_accuracy_harmonic_mean(moves))
 
     return moves
 
 if __name__ == "__main__":
     # link = "https://www.chess.com/game/live/190746404330?username=jhon_1711"
-    link = "https://www.chess.com/analysis/game/live/191231452454/review"
+    # link = "https://www.chess.com/analysis/game/live/191231452454/review"
+    link = "https://www.chess.com/analysis/game/live/191512078038/review?move=104"
     for move in game_review("jhon_1711", link, 14):
         print(move["move"], move["label"])

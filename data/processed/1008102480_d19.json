@@ -1,0 +1,41 @@
+{
+  "pgn": "[Event \"\"]\n[Site \"Chess.com\"]\n[Date \"2026.08.02\"]\n[Round \"-\"]\n[White \"jhon_1711\"]\n[Black \"RaphayelChas\"]\n[Result \"1-0\"]\n[CurrentPosition \"rnbqkbnr/1pp2ppp/8/p2Bp3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 0 4\"]\n[Timezone \"UTC\"]\n[ECO \"C40\"]\n[ECOUrl \"https://www.chess.com/openings/Kings-Pawn-Opening-Kings-Knight-Variation\"]\n[UTCDate \"2026.08.02\"]\n[UTCTime \"16:26:37\"]\n[WhiteElo \"919\"]\n[BlackElo \"482\"]\n[TimeControl \"1/259200\"]\n[Termination \"jhon_1711 won on time\"]\n[StartTime \"16:26:37\"]\n[EndDate \"2026.08.10\"]\n[EndTime \"06:57:26\"]\n[Link \"https://www.chess.com/game/daily/ef4ad0a8-8e8e-11f1-8b70-5ba70101000b\"]\n\n1. e4 {[%clk 0:00:01.1]} 1... e5 {[%clk 0:02:25.2]} 2. Nf3 {[%clk 0:00:42.8]} 2... a5 {[%clk 3:58:39.4]} 3. Bc4 {[%clk 0:51:06.9]} 3... d5 {[%clk 0:21:49.2]} 4. Bxd5 {[%clk 5:48:12.3]} 1-0\n",
+  "moves": [
+    {
+      "move": "e2e4",
+      "best": "e2e4",
+      "cp": 31
+    },
+    {
+      "move": "e7e5",
+      "best": "e7e5",
+      "cp": 31
+    },
+    {
+      "move": "g1f3",
+      "best": "g1f3",
+      "cp": 38
+    },
+    {
+      "move": "a7a5",
+      "best": "b8c6",
+      "cp": 35
+    },
+    {
+      "move": "f1c4",
+      "best": "f3e5",
+      "cp": 160
+    },
+    {
+      "move": "d7d5",
+      "best": "b8c6",
+      "cp": 61
+    },
+    {
+      "move": "c4d5",
+      "best": "e4d5",
+      "cp": 139
+    }
+  ],
+  "final_cp": 140
+}

@@ -1,0 +1,261 @@
+{
+  "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.10.22\"]\n[Round \"-\"]\n[White \"jhon_1711\"]\n[Black \"atti123456\"]\n[Result \"1-0\"]\n[CurrentPosition \"8/p3p3/2p1b1p1/Qpkp3p/N2b1Bn1/3B4/PPP3PP/R6K b - - 1 26\"]\n[Timezone \"UTC\"]\n[ECO \"B06\"]\n[ECOUrl \"https://www.chess.com/openings/Modern-Defense-Standard-Line...4.Bc4-d6-5.Nf3-Nf6\"]\n[UTCDate \"2026.10.22\"]\n[UTCTime \"17:31:39\"]\n[WhiteElo \"1702\"]\n[BlackElo \"1664\"]\n[TimeControl \"180\"]\n[Termination \"jhon_1711 won by checkmate\"]\n[StartTime \"17:31:39\"]\n[EndDate \"2026.10.22\"]\n[EndTime \"17:34:45\"]\n[Link \"https://www.chess.com/game/live/709875b6-ce3e-11f1-8eba-fd43d301000f\"]\n\n1. e4 {[%clk 0:02:59.6]} 1... d6 {[%clk 0:02:58.6]} 2. Nf3 {[%clk 0:02:58.9]} 2... Nf6 {[%clk 0:02:58.4]} 3. d4 {[%clk 0:02:58.2]} 3... c6 {[%clk 0:02:58.1]} 4. Nc3 {[%clk 0:02:57.4]} 4... g6 {[%clk 0:02:57.9]} 5. Bc4 {[%clk 0:02:57]} 5... Bg7 {[%clk 0:02:57.6]} 6. Ng5 {[%clk 0:02:56.5]} 6... h6 {[%clk 0:02:57.3]} 7. Nxf7 {[%clk 0:02:55.9]} 7... Rf8 {[%clk 0:02:54.6]} 8. Nxd8 {[%clk 0:02:53.1]} 8... Kxd8 {[%clk 0:02:53.8]} 9. e5 {[%clk 0:02:50.1]} 9... Ng4 {[%clk 0:02:51.2]} 10. f3 {[%clk 0:02:43.4]} 10... d5 {[%clk 0:02:46.1]} 11. Bd3 {[%clk 0:02:40.1]} 11... h5 {[%clk 0:02:40.5]} 12. fxg4 {[%clk 0:02:38.4]} 12... Bxg4 {[%clk 0:02:39.8]} 13. Be2 {[%clk 0:02:36.5]} 13... Bf5 {[%clk 0:02:38.1]} 14. Bg5 {[%clk 0:02:34.3]} 14... Nd7 {[%clk 0:02:35.8]} 15. O-O {[%clk 0:02:29.9]} 15... Rf7 {[%clk 0:02:35.1]} 16. e6 {[%clk 0:02:25.8]} 16... Bxe6 {[%clk 0:02:32.7]} 17. Rxf7 {[%clk 0:02:25.3]} 17... Bxf7 {[%clk 0:02:31.6]} 18. Qf1 {[%clk 0:02:23.8]} 18... Be6 {[%clk 0:02:28.8]} 19. Bd3 {[%clk 0:02:22.9]} 19... Bxd4+ {[%clk 0:02:20.1]} 20. Kh1 {[%clk 0:02:21.6]} 20... Ne5 {[%clk 0:02:14.8]} 21. Qf8+ {[%clk 0:02:12.3]} 21... Kc7 {[%clk 0:02:13.2]} 22. Qxa8 {[%clk 0:02:10.1]} 22... Ng4 {[%clk 0:02:12.5]} 23. Bf4+ {[%clk 0:01:29.2]} 23... Kb6 {[%clk 0:02:03.4]} 24. Qd8+ {[%clk 0:01:27.8]} 24... Kc5 {[%clk 0:01:54.6]} 25. Qa5+ {[%clk 0:01:18.1]} 25... b5 {[%clk 0:01:52.2]} 26. Na4# {[%clk 0:01:14.5]} 1-0\n",
+  "moves": [
+    {
+      "move": "e2e4",
+      "best": "e2e4",
+      "cp": 25
+    },
+    {
+      "move": "d7d6",
+      "best": "e7e5",
+      "cp": 28
+    },
+    {
+      "move": "g1f3",
+      "best": "d2d4",
+      "cp": 48
+    },
+    {
+      "move": "g8f6",
+      "best": "g8f6",
+      "cp": 35
+    },
+    {
+      "move": "d2d4",
+      "best": "b1c3",
+      "cp": 25
+    },
+    {
+      "move": "c7c6",
+      "best": "f6e4",
+      "cp": -77
+    },
+    {
+      "move": "b1c3",
+      "best": "b1c3",
+      "cp": 64
+    },
+    {
+      "move": "g7g6",
+      "best": "d8a5",
+      "cp": 62
+    },
+    {
+      "move": "f1c4",
+      "best": "f1e2",
+      "cp": 60
+    },
+    {
+      "move": "f8g7",
+      "best": "f8g7",
+      "cp": 49
+    },
+    {
+      "move": "f3g5",
+      "best": "c4b3",
+      "cp": 49
+    },
+    {
+      "move": "h7h6",
+      "best": "d6d5",
+      "cp": -23
+    },
+    {
+      "move": "g5f7",
+      "best": "g5f7",
+      "cp": 741
+    },
+    {
+      "move": "h8f8",
+      "best": "d8b6",
+      "cp": 709
+    },
+    {
+      "move": "f7d8",
+      "best": "f7d8",
+      "cp": 1010
+    },
+    {
+      "move": "e8d8",
+      "best": "e8d8",
+      "cp": 969
+    },
+    {
+      "move": "e4e5",
+      "best": "e4e5",
+      "cp": 949
+    },
+    {
+      "move": "f6g4",
+      "best": "f6g4",
+      "cp": 953
+    },
+    {
+      "move": "f2f3",
+      "best": "f2f3",
+      "cp": 946
+    },
+    {
+      "move": "d6d5",
+      "best": "g4e5",
+      "cp": 948
+    },
+    {
+      "move": "c4d3",
+      "best": "c4f1",
+      "cp": 955
+    },
+    {
+      "move": "h6h5",
+      "best": "g4h2",
+      "cp": 963
+    },
+    {
+      "move": "f3g4",
+      "best": "f3g4",
+      "cp": 971
+    },
+    {
+      "move": "c8g4",
+      "best": "c8g4",
+      "cp": 942
+    },
+    {
+      "move": "d3e2",
+      "best": "d3e2",
+      "cp": 943
+    },
+    {
+      "move": "g4f5",
+      "best": "g4e2",
+      "cp": 964
+    },
+    {
+      "move": "c1g5",
+      "best": "g2g4",
+      "cp": 982
+    },
+    {
+      "move": "b8d7",
+      "best": "f5e6",
+      "cp": 990
+    },
+    {
+      "move": "e1g1",
+      "best": "a2a4",
+      "cp": 998
+    },
+    {
+      "move": "f8f7",
+      "best": "f5e6",
+      "cp": 965
+    },
+    {
+      "move": "e5e6",
+      "best": "f1f3",
+      "cp": 1019
+    },
+    {
+      "move": "f5e6",
+      "best": "f5e6",
+      "cp": 958
+    },
+    {
+      "move": "f1f7",
+      "best": "f1e1",
+      "cp": 924
+    },
+    {
+      "move": "e6f7",
+      "best": "e6f7",
+      "cp": 912
+    },
+    {
+      "move": "d1f1",
+      "best": "d1d2",
+      "cp": 907
+    },
+    {
+      "move": "f7e6",
+      "best": "g7d4",
+      "cp": 822
+    },
+    {
+      "move": "e2d3",
+      "best": "g5e3",
+      "cp": 896
+    },
+    {
+      "move": "g7d4",
+      "best": "g7d4",
+      "cp": 850
+    },
+    {
+      "move": "g1h1",
+      "best": "g1h1",
+      "cp": 846
+    },
+    {
+      "move": "d7e5",
+      "best": "d8c7",
+      "cp": 834
+    },
+    {
+      "move": "f1f8",
+      "best": "f1f8",
+      "cp": 993
+    },
+    {
+      "move": "d8c7",
+      "best": "d8c7",
+      "cp": 989
+    },
+    {
+      "move": "f8a8",
+      "best": "f8a8",
+      "cp": 1004
+    },
+    {
+      "move": "e5g4",
+      "best": "e5d3",
+      "cp": 1074
+    },
+    {
+      "move": "g5f4",
+      "best": "g5f4",
+      "cp": 1087
+    },
+    {
+      "move": "c7b6",
+      "best": "d4e5",
+      "cp": 1181
+    },
+    {
+      "move": "a8d8",
+      "best": "a8d8",
+      "cp": 1997
+    },
+    {
+      "move": "b6c5",
+      "best": "b6c5",
+      "cp": 1998
+    },
+    {
+      "move": "d8a5",
+      "best": "d8a5",
+      "cp": 1998
+    },
+    {
+      "move": "b7b5",
+      "best": "b7b5",
+      "cp": 1999
+    },
+    {
+      "move": "c3a4",
+      "best": "b2b4",
+      "cp": 1999
+    }
+  ],
+  "final_cp": 2000
+}
